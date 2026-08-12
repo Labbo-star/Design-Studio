@@ -1,0 +1,41 @@
+/* Стили для тёмной темы Dark Lite */
+
+/* Применяем тёмную тему к body и всем элементам внутри */
+body.dark-lite-theme {
+  background-color: #1a1a1a !important;
+  color: #f0f0f0 !important;
+}
+
+/* Тёмный фон для всех элементов */
+body.dark-lite-theme * {
+  background-color: #1a1a1a !important;
+  color: #f0f0f0 !important;
+}
+
+/* Исключения для изображений и видео - оставляем их оригинальными */
+body.dark-lite-theme img,
+body.dark-lite-theme video,
+body.dark-lite-theme canvas {
+  background-color: transparent !important;
+}
+
+/* Ссылки делаем светлее для лучшей видимости */
+body.dark-lite-theme a {
+  color: #90caf9 !important;
+}
+
+/* Поля ввода с тёмным фоном и светлым текстом */
+body.dark-lite-theme input,
+body.dark-lite-theme textarea,
+body.dark-lite-theme select {
+  background-color: #2d2d2d !important;
+  color: #f0f0f0 !important;
+  border-color: #444 !important;
+}
+
+/* Кнопки с приятным тёмным стилем */
+body.dark-lite-theme button {
+  background-color: #333 !important;
+  color: #f0f0f0 !important;
+  border-color: #555 !important;
+}

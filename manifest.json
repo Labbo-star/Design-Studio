@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Dark Lite",
+  "version": "1.0",
+  "description": "Расширение для включения тёмной темы на веб-страницах",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}
